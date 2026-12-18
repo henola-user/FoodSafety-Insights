@@ -60,3 +60,26 @@ Open the notebook in Google Colab and run the cells.
 ## AI Disclosure
 AI assistance was used for coding guidance,
 debugging and documentation support.
+
+## Final Cleaning Results
+
+- Establishments: 7,600
+- Cleaned inspections: 31,739
+- Cleaned violations: 101,701
+
+## Grade Summary
+
+- Grade A: 19,854
+- Grade B: 7,757
+- Grade C: 3,432
+- Unscored grades: 696
+
+## Risk Summary
+
+- Low risk: 19,596
+- Elevated risk: 7,571
+- High risk: 2,557
+- Closed: 1,021
+- Unscored: 666
+- Pre-permit: 168
+- Watch: 160
